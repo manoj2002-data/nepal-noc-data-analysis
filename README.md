@@ -36,7 +36,7 @@ https://huggingface.co/spaces/manoj2002-data/nepal-noc-data-analysis
 
 **👉 Backup Demo (Streamlit):**
 https://nepal-noc-data-analysis-xxxx.streamlit.app/
-*Replace with your actual Streamlit link after deploy*
+[Streamlit](https://nepal-noc-data-analysis-6vukme6uny2dkyxbilpmyo.streamlit.app/)
 
 ## 📸 Screenshots (If App Is Sleeping, See Here)
 
