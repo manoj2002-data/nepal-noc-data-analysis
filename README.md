@@ -32,7 +32,7 @@ Analyzed 5 years of NOC (No Objection Certificate) data from Nepal Ministry of E
 ## 🚀 Live Demo
 
 **👉(Hugging Face - No Sleep):**
-https://huggingface.co/spaces/manoj2002-data/nepal-noc-data-analysis
+(https://huggingface.co/spaces/Manoj2058/nepal-noc-data-analysis)
 
 **👉 (Streamlit):**
 (https://nepal-noc-data-analysis-6vukme6uny2dkyxbilpmyo.streamlit.app/)
